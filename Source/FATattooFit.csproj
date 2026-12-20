@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Builds 1.7/Assemblies against the 1.7 game root (Waylith / UnityStubs) and Facial Animation's 1.7 DLL. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>FATattooFit</AssemblyName>
+    <RootNamespace>FATattooFit</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>..\1.7\Assemblies\</OutputPath>
+    <IntermediateOutputPath>obj\$(Configuration)\$(TargetFramework)\</IntermediateOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <RimWorld17Root>D:\SteamLibrary\steamapps\common\RimWorld</RimWorld17Root>
+    <HarmonyRoot>D:\SteamLibrary\steamapps\workshop\content\294100\2009463077</HarmonyRoot>
+    <FacialAnimationRoot>D:\SteamLibrary\steamapps\workshop\content\294100\1635901197</FacialAnimationRoot>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp"><HintPath>$(RimWorld17Root)\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityStubs"><HintPath>$(RimWorld17Root)\UnityStubs.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(HarmonyRoot)\1.7\Assemblies\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FacialAnimation"><HintPath>$(FacialAnimationRoot)\1.7\Assemblies\FacialAnimation.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+</Project>
